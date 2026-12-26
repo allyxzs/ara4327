@@ -1,0 +1,7 @@
+name: ara4327
+version: 1.0.0
+description: ARA 4327 Chronicler Streaming & Personal Catalog screen agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
